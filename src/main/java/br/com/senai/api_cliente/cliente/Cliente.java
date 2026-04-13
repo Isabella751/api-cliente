@@ -6,8 +6,8 @@ import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 
-@Table(name="categorias")
-@Entity(name="Categoria")
+@Table(name="clientes")
+@Entity(name="Cliente")
 @Getter
 @NoArgsConstructor
 @AllArgsConstructor

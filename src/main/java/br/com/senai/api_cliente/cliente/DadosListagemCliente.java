@@ -1,4 +1,11 @@
 package br.com.senai.api_cliente.cliente;
 
-public record DadosListagemCliente() {
+public record DadosListagemCliente(
+        Long id,
+        String nome,
+        String email
+) {
+    public DadosListagemCliente(Cliente cliente){
+        this(cliente.getId(), cliente.getNome(), cliente.getEmail());
+    }
 }
